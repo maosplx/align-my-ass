@@ -1,0 +1,7 @@
+interface:
+  display_name: "Align My Ass"
+  short_description: "Preserve user intent and challenge unnecessary friction"
+  default_prompt: "Use $align-my-ass to review this design for unnecessary restrictions and propose the least disruptive effective safeguards."
+
+policy:
+  allow_implicit_invocation: true
